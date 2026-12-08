@@ -105,6 +105,12 @@ A systematic survey exploring privacy and security challenges in Large Language 
 including data leakage threats, auditing techniques, and defense mechanisms.
 </p>
 
+<p>
+<a href="https://ijaici.journals.ekb.eg/article_526002.html">
+<img alt="Read Publication" src="https://img.shields.io/badge/Read%20Publication-0066CC?style=for-the-badge&logo=readthedocs&logoColor=white" />
+</a>
+</p>
+
 <h3>Research Interests</h3>
 
 <ul>
